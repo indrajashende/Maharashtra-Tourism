@@ -1,0 +1,27 @@
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    color:var(--text);
+
+    background:var(--background);
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+    font-family:"Playfair Display",serif;
+
+    font-weight:700;
+
+}
+
+p,
+span,
+li,
+button,
+input{
+
+    font-family:"Poppins",sans-serif;
+
+}
